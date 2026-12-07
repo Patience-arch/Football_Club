@@ -1,49 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#10243b">
-    <title>Apex FC | Membership</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#081629"><title>Apex FC | Membership</title><link rel="stylesheet" href="styles.css"></head>
 <body>
-    <header>
-        <h1>Apex FC</h1>
-        <p>Pride and Glory</p>
-    </header>
-    <nav aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="squad.html">Squad</a>
-        <a href="fixtures.html">Fixtures</a>
-        <a href="results.html">Results</a>
-        <a href="membership.html" aria-current="page">Membership</a>
-    </nav>
-    <main>
-        <section id="membership">
-            <p class="eyebrow">Be part of the team</p>
-            <h2>Join the Club</h2>
-            <p class="page-description">Choose your membership and register your interest in Apex FC.</p>
-            <div class="membership-area">
-                <div class="membership-photo" role="img" aria-label="Apex FC stadium"></div>
-                <form id="membershipForm">
-                <label for="name">Your name</label>
-                <input id="name" name="name" type="text" autocomplete="name" required>
-                <label for="email">Email address</label>
-                <input id="email" name="email" type="email" autocomplete="email" required>
-                <label for="membershipType">Membership type</label>
-                <select id="membershipType" name="membershipType">
-                    <option>Bronze Fan</option>
-                    <option>Silver Member</option>
-                    <option>Gold Legend</option>
-                </select>
-                <button type="submit">Send Registration</button>
-                <p id="message" aria-live="polite"></p>
-                </form>
-            </div>
-        </section>
-    </main>
-    <footer><p>&copy; 2026 Apex Football Club</p></footer>
-    <script src="script.js"></script>
-</body>
-</html>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>APEX <b>FC</b><small>PRIDE AND GLORY</small></span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="squad.html">Squad</a><a href="fixtures.html">Fixtures</a><a href="results.html">Results</a><a class="nav-cta" href="membership.html" aria-current="page">Become a member <span>↗</span></a></nav></header>
+<main>
+    <section class="page-hero membership-hero"><div><p class="eyebrow">Your club. Your people.</p><h1>Belong to<br><em>something bigger.</em></h1><p class="hero-copy">Membership is your invitation to be part of the Apex story. Find the tier that feels right and register your interest.</p></div><div class="hero-caption"><span>WEAR THE BADGE</span><span>WELCOME TO APEX</span></div></section>
+    <section class="section-block membership-section"><div class="section-heading"><div><p class="eyebrow">Choose your place</p><h2>Membership, your way</h2><p>Three ways to get closer to the club. Register your interest and our team will be in touch.</p></div></div>
+        <div class="tier-grid"><article class="tier-card"><span class="tier-index">01</span><p class="eyebrow">Start here</p><h3>Bronze Fan</h3><p>For every supporter who wants to be part of the Apex community.</p><ul><li>Club news and updates</li><li>Digital member badge</li><li>Access to member announcements</li></ul></article><article class="tier-card tier-featured"><span class="tier-index">02</span><p class="eyebrow">Closer to the action</p><h3>Silver Member</h3><p>More ways to share the excitement and stay close to your team.</p><ul><li>Everything in Bronze</li><li>Priority ticket information</li><li>Exclusive member features</li></ul><span class="popular-tag">SUPPORTER FAVOURITE</span></article><article class="tier-card"><span class="tier-index">03</span><p class="eyebrow">All-in Apex</p><h3>Gold Legend</h3><p>For the ones who want to make every moment count.</p><ul><li>Everything in Silver</li><li>Premium club updates</li><li>Special member recognition</li></ul></article></div>
+    </section>
+    <section class="section-block membership-register"><div class="membership-photo" role="img" aria-label="Apex FC stadium on matchday"></div><div class="register-panel"><p class="eyebrow">Take the next step</p><h2>Register your<br><em>interest.</em></h2><p>Tell us a little about yourself and select the membership you would like to hear about.</p><form id="membershipForm"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Full name" required><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><label for="membershipType">Membership type</label><select id="membershipType" name="membershipType"><option>Bronze Fan</option><option>Silver Member</option><option>Gold Legend</option></select><button class="button button-gold" type="submit">Send registration <span>→</span></button><p id="message" aria-live="polite"></p></form></div></section>
+</main>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>APEX <b>FC</b><small>PRIDE AND GLORY</small></span></a><p>One club. One city. One ambition.</p><span>© 2026 Apex Football Club</span></footer><script src="script.js"></script></body></html>
