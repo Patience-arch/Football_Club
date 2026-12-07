@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#081629">
+    <title>Apex FC | First Team</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>APEX <b>FC</b><small>PRIDE AND GLORY</small></span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="squad.html" aria-current="page">Squad</a><a href="fixtures.html">Fixtures</a><a href="results.html">Results</a><a class="nav-cta" href="membership.html">Become a member <span>↗</span></a></nav></header>
+    <main>
+        <section class="page-hero squad-hero"><div><p class="eyebrow">First team / 2026</p><h1>Meet the<br><em>ones who wear it.</em></h1><p class="hero-copy">Twenty-two players. One badge. Get to know the squad and pick your starting eight.</p></div><div class="hero-caption"><span>THE FIRST TEAM</span><span>UNITED IN SKY BLUE</span></div></section>
+        <section class="section-block squad-section"><div class="section-heading"><div><p class="eyebrow">The first team</p><h2>Our players</h2><p>Every shirt tells a story. Select a player to see their profile.</p></div><div class="filter-wrap"><label for="positionFilter">Filter by position</label><select id="positionFilter"><option value="all">All players</option><option value="Forward">Forwards</option><option value="Midfielder">Midfielders</option><option value="Defender">Defenders</option><option value="Goalkeeper">Goalkeepers</option></select></div></div><div id="playerCards" class="player-grid" aria-live="polite"></div></section>
+        <section class="section-block lineup-section"><div class="section-heading"><div><p class="eyebrow">Make the call</p><h2>Build your starting lineup</h2><p>Choose one player for each position. A player can only fill one slot.</p></div><div class="filter-wrap formation-picker"><label for="formationSelect">Choose a formation</label><select id="formationSelect"><option value="4-3-3">4–3–3</option><option value="4-4-2">4–4–2</option><option value="4-2-3-1">4–2–3–1</option><option value="3-5-2">3–5–2</option><option value="3-4-3">3–4–3</option><option value="5-3-2">5–3–2</option><option value="2-2-3-1">2–2–3–1</option></select></div></div><div id="formation" class="formation" aria-label="Lineup formation"></div><p id="lineupStatus" class="lineup-status" aria-live="polite">0 of 8 lineup slots filled</p></section>
+    </main>
+    <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>APEX <b>FC</b><small>PRIDE AND GLORY</small></span></a><p>One club. One city. One ambition.</p><span>© 2026 Apex Football Club</span></footer><script src="script.js"></script>
+</body></html>

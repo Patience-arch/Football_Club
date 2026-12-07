@@ -3,114 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apex FC</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#081629">
+    <meta name="description" content="Apex FC — one club, one city, one ambition. Explore the team, matchdays and membership.">
+    <title>Apex FC | Pride and Glory</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Apex FC</h1>
-        <p>Pride and Glory</p>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Apex FC home"><span class="brand-mark">A</span><span>APEX <b>FC</b><small>PRIDE AND GLORY</small></span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a><a href="squad.html">Squad</a><a href="fixtures.html">Fixtures</a><a href="results.html">Results</a><a class="nav-cta" href="membership.html">Become a member <span>↗</span></a>
+        </nav>
     </header>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#squad">Squad</a>
-        <a href="#fixtures">Fixtures</a>
-        <a href="#results">Results</a>
-        <a href="#membership">Membership</a>
-    </nav>
-
     <main>
-        <section id="home">
-            <h2>Welcome to Apex FC</h2>
-            <p>We are a football club for players and supporters. Follow our team, check upcoming matches, and become a club member.</p>
+        <section class="hero home-hero">
+            <div class="hero-content">
+                <p class="eyebrow"><span class="live-dot"></span> A club built together</p>
+                <h1>More than a club.<br><em>A community.</em></h1>
+                <p class="hero-copy">From the first whistle to the final song, Apex is powered by the people who believe. This is our city. This is our team.</p>
+                <div class="button-row"><a class="button button-gold" href="fixtures.html">Explore matchday <span>→</span></a><a class="button button-ghost" href="squad.html">Meet the first team</a></div>
+            </div>
+            <div class="hero-caption"><span>THE HOME OF APEX FC</span><span>EST. WITH AMBITION</span></div>
         </section>
-
-        <section id="squad">
-            <h2>First Team Squad</h2>
-            <ul>
-                <li>Marcus Vance — Goalkeeper</li>
-                <li>Diego Silva — Defender</li>
-                <li>Liam O'Connor — Defender</li>
-                <li>Mateo Kovac — Midfielder</li>
-                <li>Julian Brandt — Midfielder</li>
-                <li>Kai Sterling — Forward</li>
-                <li>Victor Osim — Forward</li>
-                <li>Lucas Hernandez — Defender</li>
-            </ul>
+        <section class="ticker" aria-label="Club motto"><span>ONE CLUB</span><i>✦</i><span>ONE CITY</span><i>✦</i><span>ONE AMBITION</span><i>✦</i><span>APEX FC</span></section>
+        <section class="intro-grid section-block">
+            <div><p class="eyebrow">Welcome to Apex</p><h2>Built on belief.<br><em>Driven by all of us.</em></h2></div>
+            <div><p class="lead">Apex FC is a club for everyone who loves the game: bold on the pitch, generous in the community, and always stronger together.</p><p>Follow the first team, make a day of matchday, and find your place in the stands. Whether you have been here from the beginning or are joining us today, you are part of the story.</p><a class="text-link" href="membership.html">Find your place at Apex <span>↗</span></a></div>
         </section>
-
-        <section id="fixtures">
-            <h2>Upcoming Fixtures</h2>
-            <table>
-                <tr>
-                    <th>Date</th>
-                    <th>Match</th>
-                    <th>Competition</th>
-                </tr>
-                <tr>
-                    <td>December 5, 2026</td>
-                    <td>Apex FC vs Titan United</td>
-                    <td>Premier League</td>
-                </tr>
-                <tr>
-                    <td>December 12, 2026</td>
-                    <td>Vanguard Rovers vs Apex FC</td>
-                    <td>Premier League</td>
-                </tr>
-                <tr>
-                    <td>December 16, 2026</td>
-                    <td>Apex FC vs Real Madrid S.C.</td>
-                    <td>Champions Cup</td>
-                </tr>
-            </table>
+        <section class="feature-grid section-block">
+            <a class="feature-card feature-squad" href="squad.html"><span class="feature-number">01 / THE TEAM</span><div><p class="eyebrow">Meet your first team</p><h2>Built to<br>compete.</h2><span class="circle-arrow">↗</span></div></a>
+            <a class="feature-card feature-match" href="fixtures.html"><span class="feature-number">02 / MATCHDAY</span><div><p class="eyebrow">The next chapter</p><h2>Be there<br>for every moment.</h2><span class="circle-arrow">↗</span></div></a>
         </section>
-
-        <section id="results">
-            <h2>Recent Results</h2>
-            <ul>
-                <li>Apex FC 3 - 1 Metro Strikers</li>
-                <li>Coastal Athletic 0 - 2 Apex FC</li>
-                <li>Apex FC 2 - 2 Bayern Dynamo</li>
-            </ul>
-        </section>
-
-        <section id="membership">
-            <h2>Join the Club</h2>
-            <p>Fill in the form to register your interest in Apex FC membership.</p>
-            <form id="membershipForm">
-                <label for="name">Your name</label>
-                <input id="name" name="name" type="text" required>
-
-                <label for="email">Email address</label>
-                <input id="email" name="email" type="email" required>
-
-                <label for="membershipType">Membership type</label>
-                <select id="membershipType" name="membershipType">
-                    <option>Bronze Fan</option>
-                    <option>Silver Member</option>
-                    <option>Gold Legend</option>
-                </select>
-
-                <button type="submit">Send Registration</button>
-            </form>
-            <p id="message"></p>
-        </section>
+        <section class="home-membership section-block"><div><p class="eyebrow">Your club. Your voice.</p><h2>Make matchday<br><em>mean more.</em></h2><p>Get closer to the team, share the moments, and help shape the future of Apex FC.</p><a class="button button-gold" href="membership.html">Discover membership <span>→</span></a></div><div class="home-membership-photo" role="img" aria-label="Apex FC supporters and stadium"></div></section>
     </main>
-
-    <footer>
-        <p>&copy; 2026 Apex Football Club</p>
-    </footer>
-
-    <script>
-        const form = document.getElementById("membershipForm");
-        const message = document.getElementById("message");
-
-        form.addEventListener("submit", function(event) {
-            event.preventDefault();
-            message.textContent = "Thanks for your interest in Apex FC!";
-            form.reset();
-        });
-    </script>
+    <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">A</span><span>APEX <b>FC</b><small>PRIDE AND GLORY</small></span></a><p>One club. One city. One ambition.</p><span>© 2026 Apex Football Club</span></footer>
 </body>
 </html>
