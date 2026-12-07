@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243b">
+    <title>Apex FC | Squad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Apex FC</h1>
+        <p>Pride and Glory</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="squad.html" aria-current="page">Squad</a>
+        <a href="fixtures.html">Fixtures</a>
+        <a href="results.html">Results</a>
+        <a href="membership.html">Membership</a>
+    </nav>
+
+    <main>
+        <section id="squad">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">The first team</p>
+                    <h2>First Team Squad</h2>
+                    <p>Meet the team and filter players by their position.</p>
+                </div>
+                <label class="filter-label" for="positionFilter">Show position</label>
+                <select id="positionFilter">
+                    <option value="all">All positions</option>
+                    <option value="Goalkeeper">Goalkeepers</option>
+                    <option value="Defender">Defenders</option>
+                    <option value="Midfielder">Midfielders</option>
+                    <option value="Forward">Forwards</option>
+                </select>
+            </div>
+            <div class="squad-photo">
+                <div id="playerCards" class="player-grid" aria-live="polite"></div>
+            </div>
+
+            <div class="lineup-heading">
+                <div>
+                    <h3>Build the starting lineup</h3>
+                    <p>Choose a player for each slot. Only players in that position are listed.</p>
+                </div>
+                <span class="formation-badge">4–2–2</span>
+            </div>
+            <div id="formation" class="formation" aria-label="Lineup formation"></div>
+            <p id="lineupStatus" class="lineup-status" aria-live="polite">0 of 8 lineup slots filled</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Apex Football Club</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
