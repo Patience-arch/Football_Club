@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243b">
+    <title>Apex FC | Membership</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Apex FC</h1>
+        <p>Pride and Glory</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="squad.html">Squad</a>
+        <a href="fixtures.html">Fixtures</a>
+        <a href="results.html">Results</a>
+        <a href="membership.html" aria-current="page">Membership</a>
+    </nav>
+    <main>
+        <section id="membership">
+            <p class="eyebrow">Be part of the team</p>
+            <h2>Join the Club</h2>
+            <p class="page-description">Choose your membership and register your interest in Apex FC.</p>
+            <div class="membership-area">
+                <div class="membership-photo" role="img" aria-label="Apex FC stadium"></div>
+                <form id="membershipForm">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+                <label for="membershipType">Membership type</label>
+                <select id="membershipType" name="membershipType">
+                    <option>Bronze Fan</option>
+                    <option>Silver Member</option>
+                    <option>Gold Legend</option>
+                </select>
+                <button type="submit">Send Registration</button>
+                <p id="message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer><p>&copy; 2026 Apex Football Club</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
