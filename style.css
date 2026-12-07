@@ -1,108 +1,102 @@
-    body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #222;
-            background-color: #87ceeb;
-        }
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--navy:#081629;--navy2:#10243b;--gold:#d7b46a;--gold-light:#f0d89d;--sky:#71c9e7;--ink:#142033;--muted:#a9b4c3;--white:#f6f7f8;--line:rgba(255,255,255,.14);--photo:url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(1).jpeg')}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);background-color:var(--navy);background-image:linear-gradient(180deg,rgba(8,22,41,.94),rgba(8,22,41,.97)),var(--photo);background-attachment:fixed;background-position:center;background-size:cover;font-family:'DM Sans',Arial,sans-serif;line-height:1.6}a{color:inherit}button,input,select{font:inherit}.site-header{position:relative;z-index:2;min-height:82px;padding:14px max(5vw,24px);display:flex;align-items:center;justify-content:space-between;gap:25px;background:rgba(6,17,32,.94);border-bottom:1px solid var(--line)}.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;font-size:1.05rem;font-weight:800;letter-spacing:.14em;line-height:1.1}.brand b{color:var(--gold)}.brand small{display:block;margin-top:5px;color:#aab6c5;font-size:.55rem;letter-spacing:.2em}.brand-mark{width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);font-family:'Playfair Display',serif;font-size:1.5rem;transform:skew(-7deg)}nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px)}nav a{color:#d3d9e1;text-decoration:none;font-size:.83rem;font-weight:600;transition:color .2s}nav a:hover,nav a[aria-current=page]{color:var(--gold-light)}nav .nav-cta{padding:11px 16px;border:1px solid rgba(215,180,106,.65);color:var(--gold-light)}nav .nav-cta span{margin-left:9px}main{width:min(1180px,90%);margin:0 auto}.hero{position:relative;min-height:590px;display:flex;align-items:center;padding:clamp(42px,8vw,100px);overflow:hidden;background-position:center;background-size:cover;border:1px solid rgba(255,255,255,.08)}.home-hero{margin-top:24px;background-image:linear-gradient(90deg,rgba(5,16,31,.9),rgba(5,16,31,.52) 52%,rgba(5,16,31,.1)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(1).jpeg')}.hero-content{max-width:670px}.hero h1,.page-hero h1{margin:10px 0 20px;font-size:clamp(3.2rem,7vw,6.4rem);line-height:.98;letter-spacing:-.055em}.hero h1 em,.page-hero h1 em,h2 em{color:var(--gold-light);font-family:'Playfair Display',Georgia,serif;font-weight:600}.eyebrow{margin:0 0 10px;color:var(--gold);font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.live-dot{display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:#8dc6a5;box-shadow:0 0 12px #8dc6a5}.hero-copy{max-width:560px;color:#e0e4e9;font-size:1.05rem}.button-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.button{min-height:48px;padding:13px 19px;display:inline-flex;align-items:center;justify-content:center;gap:22px;text-decoration:none;font-weight:800;font-size:.82rem;letter-spacing:.02em;border:1px solid transparent;cursor:pointer}.button-gold{background:var(--gold);color:var(--navy)}.button-gold:hover{background:var(--gold-light)}.button-ghost{border-color:rgba(255,255,255,.42);color:#fff;background:rgba(8,22,41,.18)}.button-ghost:hover{border-color:var(--gold);color:var(--gold-light)}.hero-caption{position:absolute;right:30px;bottom:22px;left:30px;display:flex;justify-content:space-between;color:rgba(255,255,255,.72);font-size:.62rem;font-weight:700;letter-spacing:.2em}.ticker{margin:0;padding:15px 12px;display:flex;justify-content:center;gap:clamp(13px,4vw,48px);flex-wrap:wrap;background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:800;letter-spacing:.16em}.ticker i{font-style:normal}.section-block{margin:72px 0}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start;padding:30px 3%}.intro-grid h2,.section-heading h2,.home-membership h2,.matchday-grid h2,.register-panel h2,.profile-note h2{margin:0;color:white;font-size:clamp(2.1rem,4vw,3.6rem);line-height:1.06;letter-spacing:-.04em}.intro-grid p:not(.eyebrow),.matchday-grid p:not(.eyebrow),.home-membership p:not(.eyebrow),.profile-note p:not(.eyebrow){color:#bdc7d2}.lead{font-size:1.18rem;color:#f1f3f5!important}.text-link{display:inline-flex;gap:16px;margin-top:14px;color:var(--gold-light);font-size:.86rem;font-weight:800;text-decoration:none}.text-link:hover{text-decoration:underline}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature-card{min-height:350px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;background-position:center;background-size:cover;border:1px solid var(--line);transition:transform .25s}.feature-card:hover{transform:translateY(-4px)}.feature-squad{background-image:linear-gradient(0deg,rgba(6,17,32,.94),rgba(6,17,32,.12)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(3).jpeg')}.feature-match{background-image:linear-gradient(0deg,rgba(6,17,32,.92),rgba(6,17,32,.14)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(2).jpeg')}.feature-number{font-size:.65rem;letter-spacing:.16em;color:#d7dce2}.feature-card h2{margin:0;font-size:2.4rem;line-height:1.05}.circle-arrow{width:40px;height:40px;margin-top:17px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold)}.home-membership{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}.home-membership p{max-width:420px}.home-membership-photo,.membership-photo,.matchday-photo,.results-photo{min-height:330px;background-position:center;background-size:cover}.home-membership-photo{background-image:linear-gradient(0deg,rgba(6,17,32,.16),rgba(6,17,32,.16)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01.jpeg')}.page-hero{min-height:410px;margin-top:24px;padding:55px 7%;background-image:linear-gradient(90deg,rgba(5,16,31,.88),rgba(5,16,31,.3)),var(--photo)}.page-hero h1{font-size:clamp(3rem,6vw,5.3rem)}.squad-hero{background-image:linear-gradient(90deg,rgba(5,16,31,.91),rgba(5,16,31,.3)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(3).jpeg')}.fixtures-hero{background-image:linear-gradient(90deg,rgba(5,16,31,.91),rgba(5,16,31,.25)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(2).jpeg')}.results-hero{background-image:linear-gradient(90deg,rgba(5,16,31,.9),rgba(5,16,31,.3)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(2).jpeg')}.membership-hero{background-image:linear-gradient(90deg,rgba(5,16,31,.9),rgba(5,16,31,.25)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01.jpeg')}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:25px}.section-heading h2{font-size:clamp(2rem,4vw,3rem)}.section-heading>div>p:last-child{margin-bottom:0;color:#aeb9c6}.filter-wrap{min-width:200px}.filter-wrap label,.register-panel label{display:block;margin:0 0 7px;color:#d0d7df;font-size:.78rem;font-weight:700}.filter-wrap select,.register-panel input,.register-panel select{width:100%;min-height:45px;padding:10px 12px;border:1px solid rgba(255,255,255,.2);border-radius:0;background:#10243b;color:#fff}.filter-wrap select:focus,.register-panel input:focus,.register-panel select:focus{outline:2px solid var(--gold)}.player-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.player-card-link{color:inherit;text-decoration:none}.player-card{height:100%;min-height:126px;padding:13px;display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,rgba(20,43,67,.95),rgba(10,26,45,.97));border:1px solid rgba(255,255,255,.12);transition:transform .2s,border-color .2s,background .2s}.player-card-link:hover .player-card,.player-card-link:focus-visible .player-card{transform:translateY(-3px);border-color:var(--gold);background:#183554}.player-card-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.player-portrait{width:70px;height:82px;flex:0 0 70px;object-fit:cover;background:#e9edf0}.player-info{display:grid;gap:3px}.player-info strong{font-size:.9rem}.player-role{color:#aebcca;font-size:.75rem}.player-number{color:var(--gold);font-size:.68rem;font-weight:800;letter-spacing:.1em}.lineup-section{padding:30px;background:rgba(13,32,53,.84);border:1px solid var(--line)}.formation-badge{padding:7px 12px;border:1px solid var(--gold);color:var(--gold-light);font-size:.75rem;font-weight:800;letter-spacing:.08em}.formation{display:grid;gap:12px;padding:23px;background:linear-gradient(rgba(18,57,57,.65),rgba(18,57,57,.65)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(3).jpeg') center/cover;border:1px solid rgba(255,255,255,.12)}.formation-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.formation-slot{width:min(180px,100%);display:grid;justify-items:center;gap:5px}.slot-marker{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:var(--navy);font-size:.65rem;font-weight:800}.formation-slot label{font-size:.75rem;color:white}.formation-slot select{width:100%;padding:8px;border:1px solid rgba(255,255,255,.24);background:#10243b;color:white}.lineup-status{margin:16px 0 0;color:var(--gold-light);font-weight:700;font-size:.85rem}.season-label{color:var(--gold);font-size:.7rem;font-weight:800;letter-spacing:.12em}.fixture-list{display:grid;gap:12px}.fixture-card{min-height:130px;padding:19px 22px;display:grid;grid-template-columns:84px 1fr auto;gap:22px;align-items:center;background:linear-gradient(100deg,rgba(21,43,65,.97),rgba(9,24,42,.97));border:1px solid var(--line)}.fixture-date{width:68px;height:68px;display:grid;align-content:center;justify-items:center;border:1px solid rgba(215,180,106,.7);color:var(--gold-light)}.fixture-date span{font-size:1.85rem;font-weight:800;line-height:1}.fixture-date small{font-size:.65rem;font-weight:800;letter-spacing:.15em}.fixture-detail .eyebrow{font-size:.61rem}.fixture-detail h3{margin:4px 0;font-size:clamp(1.05rem,2.5vw,1.5rem)}.fixture-detail h3 span{color:var(--gold);font-family:'Playfair Display',serif;font-style:italic}.fixture-detail p{margin:0;color:#aeb9c6;font-size:.78rem}.fixture-action{color:var(--gold-light);font-size:.67rem;font-weight:800;letter-spacing:.1em;text-decoration:none}.fixture-action span{margin-left:8px}.matchday-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.matchday-grid h2{font-size:clamp(2rem,4vw,3rem)}.matchday-photo{background-image:url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(1).jpeg')}.results-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px}.results-photo{min-height:400px;background-image:url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(2).jpeg')}.results-list{display:grid;gap:12px}.result-card{padding:17px 19px;background:rgba(20,43,67,.9);border:1px solid var(--line)}.result-meta{display:flex;justify-content:space-between;color:var(--gold);font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.score-row{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:16px 0 8px;font-weight:700}.score-row span:last-child{text-align:right}.score-row strong{font-size:1.7rem;white-space:nowrap}.score-row strong i{color:var(--gold);font-style:normal}.result-note{margin:0;color:#aeb9c6;font-size:.75rem}.quote-band{margin:72px 0;padding:65px 20px;text-align:center;background:linear-gradient(90deg,rgba(10,27,47,.78),rgba(10,27,47,.92)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(1).jpeg') center/cover;border:1px solid var(--line)}.quote-band blockquote{margin:8px auto 14px;font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.8rem,4vw,3rem);color:#fff}.quote-band>span{font-size:.63rem;letter-spacing:.18em;color:var(--gold)}.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tier-card{position:relative;min-height:300px;padding:24px;background:rgba(17,39,62,.92);border:1px solid var(--line)}.tier-card h3{margin:5px 0 8px;color:#fff;font-size:1.55rem}.tier-card>p:not(.eyebrow){color:#b4bfcb;font-size:.85rem}.tier-index{float:right;color:rgba(215,180,106,.55);font-family:'Playfair Display',serif;font-size:1.6rem}.tier-card ul{padding-left:18px;color:#d3dae2;font-size:.8rem;line-height:2}.tier-card li::marker{color:var(--gold)}.tier-featured{border-color:var(--gold);background:linear-gradient(145deg,rgba(39,52,62,.98),rgba(17,39,62,.95))}.popular-tag{position:absolute;right:15px;bottom:14px;color:var(--gold);font-size:.56rem;font-weight:800;letter-spacing:.1em}.membership-register{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:stretch}.membership-photo{min-height:510px;background-image:linear-gradient(0deg,rgba(6,17,32,.22),rgba(6,17,32,.05)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01.jpeg')}.register-panel{padding:29px;background:rgba(15,35,56,.9);border:1px solid var(--line)}.register-panel h2{font-size:2.5rem}.register-panel>p:not(.eyebrow){color:#b7c2ce;font-size:.88rem}.register-panel form{margin-top:20px}.register-panel input,.register-panel select{margin-bottom:15px}.register-panel .button{margin-top:4px}.register-panel #message{min-height:24px;color:var(--gold-light);font-weight:700;font-size:.82rem}.player-profile{display:grid;grid-template-columns:.75fr 1.25fr;gap:40px;align-items:center;min-height:520px;background-image:linear-gradient(90deg,rgba(5,16,31,.93),rgba(5,16,31,.74)),url('https://raw.githubusercontent.com/Patience-arch/Football_Club/main/WhatsApp%20Image%202026-12-07%20at%2007.46.01%20(3).jpeg')}.profile-kit{width:min(100%,260px);height:310px;margin:auto;background-position:center;background-size:contain;background-repeat:no-repeat}.profile-position{color:var(--gold-light);font-weight:800;letter-spacing:.12em;text-transform:uppercase}.profile-note{text-align:center}.profile-note p:last-child{max-width:520px;margin:14px auto}.site-footer{min-height:100px;padding:24px max(5vw,24px);display:flex;align-items:center;justify-content:space-between;gap:20px;background:#050f1e;border-top:1px solid var(--line)}.site-footer>p,.site-footer>span{color:#a7b2bf;font-size:.75rem}.site-footer>span{text-align:right}
+@media(max-width:850px){.site-header{align-items:flex-start;flex-direction:column}.site-header nav{width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}.player-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.membership-register{gap:20px}.fixture-card{grid-template-columns:70px 1fr auto;gap:14px}}
+@media(max-width:620px){main{width:min(100% - 28px,1180px)}.site-header{padding:14px}.site-header nav{justify-content:flex-start;gap:8px 17px}.site-header nav a{font-size:.76rem}.site-header nav .nav-cta{padding:7px 9px}.hero{min-height:470px;padding:35px 24px}.home-hero{margin-top:14px}.hero h1,.page-hero h1{font-size:clamp(2.8rem,14vw,4.6rem)}.hero-caption{right:18px;left:18px;font-size:.52rem;letter-spacing:.1em}.ticker{gap:10px;font-size:.58rem}.section-block{margin:48px 0}.intro-grid,.feature-grid,.home-membership,.matchday-grid,.results-layout,.membership-register,.player-profile{grid-template-columns:1fr}.intro-grid{gap:18px;padding:12px 2%}.feature-card{min-height:280px}.home-membership{gap:22px}.page-hero{min-height:360px;margin-top:14px;padding:40px 25px}.section-heading{align-items:flex-start;flex-direction:column}.filter-wrap{width:100%}.player-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.player-card{min-height:105px;padding:9px;gap:8px}.player-portrait{width:55px;height:68px;flex-basis:55px}.player-info strong{font-size:.77rem}.player-role{font-size:.67rem}.lineup-section{padding:19px}.formation{padding:13px}.formation-slot{width:calc(50% - 8px)}.fixture-card{grid-template-columns:56px 1fr;gap:12px;padding:14px}.fixture-date{width:53px;height:58px}.fixture-date span{font-size:1.5rem}.fixture-action{grid-column:2}.fixture-detail h3{font-size:1.05rem}.matchday-photo{min-height:260px}.results-photo{min-height:240px}.score-row{gap:6px;font-size:.78rem}.score-row strong{font-size:1.35rem}.tier-grid{grid-template-columns:1fr}.tier-card{min-height:auto}.membership-photo{min-height:280px}.profile-kit{height:230px}.site-footer{align-items:flex-start;flex-direction:column;gap:9px}.site-footer>span{text-align:left}}
+@media(max-width:380px){.player-grid{grid-template-columns:1fr}.player-card{min-height:95px}.formation-slot{width:100%}.score-row{grid-template-columns:1fr auto 1fr;font-size:.7rem}}
+@media(prefers-reduced-motion:reduce){,::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
-        header {
-            padding: 20px;
-            color: white;
-            background-color: navy;
-            text-align: center;
-        }
+:root{--navy:#183153;--navy2:#71c9e7;--gold:#d83a4e;--gold-light:#71c9e7;--sky:#71c9e7;--ink:#183153;--white:#fff;--line:rgba(24,49,83,.18)}
+body{color:#183153;background-color:#fff;background-image:linear-gradient(180deg,rgba(255,255,255,.91),rgba(255,255,255,.95)),var(--photo)}
+.site-header{background:#71c9e7;border-bottom:3px solid #d83a4e}
+.brand,.site-header nav a{color:#183153}
+.brand b{color:#d83a4e}
+.brand small{color:#183153}
+.brand-mark{border-color:#d83a4e;color:#d83a4e}
+.site-header nav a:hover,.site-header nav a[aria-current=page]{color:#fff}
+.site-header nav .nav-cta{background:#d83a4e;border-color:#d83a4e;color:#fff}
+.site-header nav .nav-cta:hover{background:#b9273d;color:#fff}
+.site-footer{background:#71c9e7;border-top:3px solid #d83a4e}
+.site-footer .brand,.site-footer>p,.site-footer>span{color:#183153}
+.site-footer .brand small{color:#183153}
+.ticker{background:#d83a4e;color:#fff}
+.intro-grid p:not(.eyebrow),.matchday-grid p:not(.eyebrow),.home-membership p:not(.eyebrow),.profile-note p:not(.eyebrow),.section-heading>div>p:last-child{color:#41556d}
+.lead{color:#183153!important}
+.eyebrow,.season-label,.text-link,.fixture-action,.player-number{color:#d83a4e}
+.button-gold,button{background:#d83a4e;color:#fff}
+.button-gold:hover,button:hover{background:#b9273d;color:#fff}
+.button-ghost{border-color:#71c9e7;color:#fff}
+.button-ghost:hover{border-color:#d83a4e;color:#fff}
+.feature-card,.page-hero,.quote-band{border-color:rgba(113,201,231,.65)}
+.section-heading h2,.intro-grid h2,.home-membership h2,.matchday-grid h2,.register-panel h2,.profile-note h2{color:#183153}
+.player-card{background:linear-gradient(145deg,#183153,#0b1c33);border-color:rgba(113,201,231,.55)}
+.player-card-link:hover .player-card,.player-card-link:focus-visible .player-card{background:linear-gradient(145deg,#24466d,#183153);border-color:#d83a4e}
+.player-info strong,.player-role{color:#fff}
+.player-number{color:#71c9e7}
+.fixture-card,.result-card,.tier-card,.register-panel,.lineup-section{background:rgba(255,255,255,.78);color:#183153;border-color:rgba(24,49,83,.2);backdrop-filter:blur(8px)}
+.fixture-detail h3,.tier-card h3,.register-panel label{color:#183153}
+.fixture-detail p,.result-note,.tier-card>p:not(.eyebrow),.tier-card ul,.register-panel>p:not(.eyebrow){color:#41556d}
+.fixture-date{border-color:#d83a4e;color:#d83a4e}
+.fixture-detail h3 span,.score-row strong i,.tier-card li::marker{color:#d83a4e}
+.result-meta{color:#d83a4e}
+.tier-featured{border-color:#d83a4e;background:#f2fbfe}
+.popular-tag{color:#d83a4e}
+.formation-badge{border-color:#d83a4e;color:#d83a4e}
+.lineup-status{color:#183153}
+.filter-wrap label{color:#183153}
+.filter-wrap select,.register-panel input,.register-panel select,.formation-slot select{color:#183153;background:#fff;border:1px solid #71c9e7}
+input,select,textarea{color:#183153;background-color:#fff;border:1px solid #71c9e7;border-radius:0}
+input::placeholder,textarea::placeholder{color:#718096}
+input:focus,select:focus,textarea:focus{outline:2px solid #d83a4e;outline-offset:2px}
+.register-panel #message{color:#183153}
+.formation-slot label{color:#fff}
+.profile-position{color:#71c9e7}
+@media(max-width:620px){.player-card{background:linear-gradient(145deg,#183153,#0b1c33)}}
 
-        nav {
-            padding: 12px;
-            background-color: #ffbf00;
-            text-align: center;
-        }
-
-        nav a {
-            margin: 0 10px;
-            color: #183153;
-            font-weight: bold;
-            text-decoration: none;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        main {
-            width: 90%;
-            max-width: 900px;
-            margin: 20px auto;
-        }
-
-        section {
-            margin-bottom: 20px;
-            padding: 20px;
-            background-color: white;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-        }
-
-        h2 {
-            color: #183153;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        th, td {
-            padding: 10px;
-            border: 1px solid #ccc;
-            text-align: left;
-        }
-
-        th {
-            background-color: #eee;
-        }
-
-        label, input, select {
-            display: block;
-            margin-top: 10px;
-        }
-
-        input, select {
-            box-sizing: border-box;
-            width: 100%;
-            max-width: 400px;
-            padding: 9px;
-        }
-
-        button {
-            margin-top: 15px;
-            padding: 10px 16px;
-            color: white;
-            background-color: #183153;
-            border: 0;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background-color: #284a73;
-        }
-
-        footer {
-            padding: 15px;
-            color: white;
-            background-color: #183153;
-            text-align: center;
-        }
-
-        @media (max-width: 600px) {
-            nav a {
-                display: inline-block;
-                margin: 5px;
-            }
-
-            table {
-                font-size: 14px;
-            }
-        }
+/* Polished club finish */
+:root{--navy:#183153;--sky:#71c9e7;--red:#d83a4e;--gold:#d83a4e;--gold-light:#71c9e7}
+body{background-image:linear-gradient(180deg,rgba(255,255,255,.58),rgba(255,255,255,.72)),var(--photo);background-attachment:fixed;background-size:cover;background-position:center;color:#183153}
+.site-header{position:sticky;top:0;box-shadow:0 8px 24px rgba(24,49,83,.12);backdrop-filter:blur(12px)}
+.brand{transition:transform .2s ease}.brand:hover{transform:translateY(-2px)}
+.site-header nav a:not(.nav-cta){position:relative;padding:8px 0}
+.site-header nav a:not(.nav-cta)::after{position:absolute;right:0;bottom:2px;left:0;height:2px;background:#d83a4e;content:"";transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
+.site-header nav a:not(.nav-cta):hover::after,.site-header nav a:not(.nav-cta)[aria-current=page]::after{transform:scaleX(1)}
+.site-header nav .nav-cta{box-shadow:0 5px 14px rgba(216,58,78,.2);transition:transform .2s ease,box-shadow .2s ease}
+.site-header nav .nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(216,58,78,.3)}
+.home-hero,.page-hero{isolation:isolate;box-shadow:0 18px 45px rgba(24,49,83,.18);border-radius:4px}
+.home-hero::before,.page-hero:not(.player-profile)::before{position:absolute;z-index:-1;inset:0;border:1px solid rgba(255,255,255,.35);content:"";pointer-events:none}
+.hero h1,.page-hero h1{text-shadow:0 3px 24px rgba(0,0,0,.22)}
+.button{border-radius:3px;box-shadow:0 7px 18px rgba(24,49,83,.12);transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.button:hover{transform:translateY(-2px);box-shadow:0 11px 25px rgba(24,49,83,.2)}
+.button-ghost{background:rgba(24,49,83,.48);backdrop-filter:blur(5px)}
+.ticker{box-shadow:0 8px 22px rgba(216,58,78,.16)}
+.section-block{position:relative}
+.intro-grid,.matchday-grid,.home-membership{padding-top:12px;padding-bottom:12px}
+.feature-card{position:relative;overflow:hidden;border-radius:4px;box-shadow:0 12px 30px rgba(24,49,83,.16)}
+.feature-card::before{position:absolute;inset:0;background:linear-gradient(135deg,rgba(113,201,231,.18),transparent 55%);content:"";pointer-events:none}
+.feature-card>*{position:relative}
+.feature-card:hover{box-shadow:0 20px 38px rgba(24,49,83,.25)}
+.home-membership-photo,.membership-photo,.matchday-photo,.results-photo{border-radius:4px;box-shadow:0 16px 34px rgba(24,49,83,.2)}
+.section-heading{padding-bottom:16px;border-bottom:1px solid rgba(24,49,83,.13)}
+.section-heading h2,.intro-grid h2,.home-membership h2,.matchday-grid h2,.register-panel h2,.profile-note h2{letter-spacing:-.045em}
+.player-card{position:relative;overflow:hidden;border-radius:4px;box-shadow:0 8px 20px rgba(8,22,41,.2)}
+.player-card::after{position:absolute;top:0;right:0;width:4px;height:100%;background:#71c9e7;content:"";opacity:.75;transition:width .2s ease,background .2s ease}
+.player-card-link:hover .player-card::after,.player-card-link:focus-visible .player-card::after{width:7px;background:#d83a4e}
+.player-portrait{border-radius:3px;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+.fixture-card,.result-card,.tier-card,.register-panel,.lineup-section{border-radius:4px;box-shadow:0 8px 24px rgba(24,49,83,.08);transition:transform .2s ease,box-shadow .2s ease}
+.fixture-card:hover,.tier-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(24,49,83,.14)}
+.fixture-action{padding:10px 13px;border:1px solid rgba(216,58,78,.35);border-radius:3px;transition:background .2s ease,color .2s ease}
+.fixture-action:hover{background:#d83a4e;color:#fff}
+.result-card{border-left:4px solid #71c9e7}
+.tier-card{padding:28px}
+.tier-featured{box-shadow:0 12px 28px rgba(216,58,78,.12)}
+.formation{border-radius:4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.formation-slot select,.filter-wrap select,.register-panel input,.register-panel select{border-radius:3px;transition:border-color .2s ease,box-shadow .2s ease}
+.filter-wrap select:focus,.register-panel input:focus,.register-panel select:focus,.formation-slot select:focus{box-shadow:0 0 0 4px rgba(216,58,78,.14)}
+.register-panel{padding:clamp(22px,4vw,36px)}
+.register-panel .button{width:100%}
+.quote-band{border-radius:4px;box-shadow:0 14px 34px rgba(24,49,83,.14)}
+.site-footer{box-shadow:0 -6px 22px rgba(24,49,83,.08)}
+:focus-visible{outline:3px solid #d83a4e;outline-offset:3px}
+@media(max-width:620px){.site-header{position:relative}.section-heading{padding-bottom:12px}.feature-card{box-shadow:0 8px 22px rgba(24,49,83,.16)}.tier-card{padding:22px}.site-header nav a:not(.nav-cta)::after{bottom:-2px}}
+@media(prefers-reduced-motion:reduce){.brand,.button,.feature-card,.fixture-card,.tier-card,.site-header nav a::after{transition:none!important}}
