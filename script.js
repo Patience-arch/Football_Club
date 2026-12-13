@@ -136,11 +136,44 @@ if (playerName) {
 }
 
 const membershipForm = document.getElementById("membershipForm");
+
 if (membershipForm) {
-    membershipForm.addEventListener("submit", event => {
+    membershipForm.addEventListener("submit", async event => {
         event.preventDefault();
-        const selectedTier = document.getElementById("membershipType").value;
-        document.getElementById("message").textContent = `Thanks for your interest in ${selectedTier}! Your registration has been recorded.`;
-        membershipForm.reset();
+
+        const member = {
+            fullName: document.getElementById("name").value.trim(),
+            email: document.getElementById("email").value.trim(),
+            membershipType: document.getElementById("membershipType").value
+        };
+
+        const jsonData = JSON.stringify(member);
+
+        try {
+            const response = await fetch("/api/members", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: jsonData
+            });
+
+            const result = await response.json();
+
+            if (response.ok) {
+                document.getElementById("message").textContent =
+                    `Thank you, ${member.fullName}! Your ${member.membershipType} registration was successful.`;
+
+                membershipForm.reset();
+            } else {
+                document.getElementById("message").textContent =
+                    result.message || "Registration failed. Please try again.";
+            }
+
+        } catch (error) {
+            document.getElementById("message").textContent =
+                "Unable to connect to the server. Please try again.";
+            console.error(error);
+        }
     });
 }
