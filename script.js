@@ -1,3 +1,12 @@
+const SUPABASE_URL =
+    "https://qkhwiokqffavrigjfzvq.supabase.co";
+
+const SUPABASE_ANON_KEY = "sb_publishable_cuNuikGdcxpNqeIYOtSUXw_39hOEw5a";
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_ANON_KEY
+);
 const players = [
     { name: "Marcus Vance", number: 1, position: "Goalkeeper" },
     { name: "Theo Grant", number: 13, position: "Goalkeeper" },
@@ -135,6 +144,7 @@ if (playerName) {
     }
 }
 
+// Membership registration using Supabase
 const membershipForm = document.getElementById("membershipForm");
 
 if (membershipForm) {
@@ -142,38 +152,34 @@ if (membershipForm) {
         event.preventDefault();
 
         const member = {
-            fullName: document.getElementById("name").value.trim(),
+            full_name: document.getElementById("name").value.trim(),
             email: document.getElementById("email").value.trim(),
-            membershipType: document.getElementById("membershipType").value
+            membership_type: document.getElementById("membershipType").value
         };
 
-        const jsonData = JSON.stringify(member);
+        const message = document.getElementById("message");
+
+        message.textContent = "Submitting your registration...";
 
         try {
-            const response = await fetch("/api/members", {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json"
-                },
-                body: jsonData
-            });
+        const { error } = await supabaseClient
+    .from("memberships")
+    .insert([member]);
 
-            const result = await response.json();
-
-            if (response.ok) {
-                document.getElementById("message").textContent =
-                    `Thank you, ${member.fullName}! Your ${member.membershipType} registration was successful.`;
-
-                membershipForm.reset();
-            } else {
-                document.getElementById("message").textContent =
-                    result.message || "Registration failed. Please try again.";
+            if (error) {
+                throw error;
             }
 
+            message.textContent =
+                `Thank you, ${member.full_name}! Your ${member.membership_type} registration was successful.`;
+
+            membershipForm.reset();
+
         } catch (error) {
-            document.getElementById("message").textContent =
-                "Unable to connect to the server. Please try again.";
-            console.error(error);
+            console.error("Registration error:", error);
+
+            message.textContent =
+                "Registration failed. Please try again.";
         }
     });
 }
