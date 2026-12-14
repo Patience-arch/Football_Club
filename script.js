@@ -3,10 +3,9 @@ const SUPABASE_URL =
 
 const SUPABASE_ANON_KEY = "sb_publishable_cuNuikGdcxpNqeIYOtSUXw_39hOEw5a";
 
-const supabaseClient = window.supabase.createClient(
-    SUPABASE_URL,
-    SUPABASE_ANON_KEY
-);
+const supabaseClient = window.supabase?.createClient
+    ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+    : null;
 const players = [
     { name: "Marcus Vance", number: 1, position: "Goalkeeper" },
     { name: "Theo Grant", number: 13, position: "Goalkeeper" },
@@ -83,7 +82,7 @@ if (playerCards && positionFilter && formation && formationSelect && lineupStatu
         const assignedPlayers = new Set(Object.values(assignments).filter(Boolean));
         const visiblePlayers = players.filter(player => positionFilter.value === "all" || player.position === positionFilter.value);
         playerCards.innerHTML = visiblePlayers.map(player => {
-            const profileUrl = `player.html?name=${encodeURIComponent(player.name)}`;
+            const profileUrl = `players.html?name=${encodeURIComponent(player.name)}`;
             return `<a class="player-card-link" href="${profileUrl}"><article class="player-card"><img class="player-portrait" src="${jerseyImage(player)}" alt="${player.position} jersey back for ${player.name}, number ${player.number}"><div class="player-info"><span class="player-number">SQUAD NO. ${player.number}</span><strong>${player.name}</strong><span class="player-role">${player.position}${assignedPlayers.has(player.name) ? " · In lineup" : ""}</span></div></article></a>`;
         }).join("");
     }
@@ -158,6 +157,11 @@ if (membershipForm) {
         };
 
         const message = document.getElementById("message");
+
+        if (!supabaseClient) {
+            message.textContent = "Registration service is unavailable. Please try again later.";
+            return;
+        }
 
         message.textContent = "Submitting your registration...";
 
